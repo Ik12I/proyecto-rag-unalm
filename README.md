@@ -6,6 +6,7 @@ Proyecto final de Ciencia de Datos 2: sistema empresarial basado en **LLMs, RAG 
 - Rodrigo Mendoza
 - Juliana Quispe
 - Gianela Huazo
+
 **Video de exposición:** [enlace al video]
 
 ## 1. Caso y problema
