@@ -1,0 +1,6 @@
+solicitud,herramienta,esperada,acierta_herramienta,exito
+¿Cuántos créditos mínimos debe tener una maestría de especialización?,consultar_reglamentos,consultar_reglamentos,True,True
+Genera un resumen del reglamento de tesis,generar_resumen,generar_resumen,True,True
+Hazme un reporte en PDF sobre las becas de alimentos,generar_pdf,generar_pdf,True,True
+Envía un correo al decano pidiendo una reunión,ninguna,ninguna,True,True
+Resume el reglamento de vacaciones,generar_resumen,generar_resumen,True,False
